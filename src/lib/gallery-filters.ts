@@ -74,7 +74,7 @@ export function filterShaders(dimension: FilterDimension, slug: string): Shader[
 }
 
 export function getFilterTitle(dimension: FilterDimension, slug: string): string {
-	if (dimension === 'all') return 'All Shaders';
+	if (dimension === 'all') return '全シェーダー';
 	if (dimension === 'tag') return tagLabels[slug as ShaderTag] ?? slug;
 	if (dimension === 'technique') return techniqueLabels[slug as ShaderTechnique] ?? slug;
 	if (dimension === 'inspiration') {
@@ -85,12 +85,12 @@ export function getFilterTitle(dimension: FilterDimension, slug: string): string
 }
 
 export function getFilterDescription(dimension: FilterDimension, slug: string, count: number): string {
-	if (dimension === 'all') return `${count} production-ready shaders & effects. Click to explore, configure, and download.`;
-	if (dimension === 'tag') return `${count} shaders tagged "${tagLabels[slug as ShaderTag]}"`;
-	if (dimension === 'technique') return `${count} shaders built with ${techniqueLabels[slug as ShaderTechnique]}`;
+	if (dimension === 'all') return `${count}個の本格シェーダー＆エフェクト。クリックして探索、設定、ダウンロード。`;
+	if (dimension === 'tag') return `「${tagLabels[slug as ShaderTag]}」タグのシェーダー ${count}個`;
+	if (dimension === 'technique') return `${techniqueLabels[slug as ShaderTechnique]}で制作されたシェーダー ${count}個`;
 	if (dimension === 'inspiration') {
 		const name = getFilterTitle('inspiration', slug);
-		return `${count} shader${count !== 1 ? 's' : ''} inspired by ${name}`;
+		return `${name}にインスパイアされたシェーダー ${count}個`;
 	}
 	return '';
 }
@@ -98,21 +98,21 @@ export function getFilterDescription(dimension: FilterDimension, slug: string, c
 export function getSidebarSections(): FilterSection[] {
 	const sections: FilterSection[] = [];
 
-	// Browse
+	// 閲覧
 	sections.push({
-		title: 'Browse',
+		title: '閲覧',
 		categories: [
 			{
 				dimension: 'all',
 				slug: 'all',
-				label: 'All Shaders',
+				label: '全シェーダー',
 				count: shaders.length,
 				href: '/gallery/all'
 			}
 		]
 	});
 
-	// Style (tags)
+	// スタイル (タグ)
 	const tagCounts = new Map<ShaderTag, number>();
 	for (const s of shaders) {
 		for (const t of s.tags) {
@@ -120,7 +120,7 @@ export function getSidebarSections(): FilterSection[] {
 		}
 	}
 	sections.push({
-		title: 'Style',
+		title: 'スタイル',
 		categories: (Object.keys(tagLabels) as ShaderTag[]).map((tag) => ({
 			dimension: 'tag' as FilterDimension,
 			slug: tag,
@@ -130,13 +130,13 @@ export function getSidebarSections(): FilterSection[] {
 		}))
 	});
 
-	// Technique
+	// テクニック
 	const techCounts = new Map<string, number>();
 	for (const s of shaders) {
 		techCounts.set(s.technique, (techCounts.get(s.technique) ?? 0) + 1);
 	}
 	sections.push({
-		title: 'Technique',
+		title: 'テクニック',
 		categories: (['webgl', 'canvas-2d'] as ShaderTechnique[]).map((tech) => ({
 			dimension: 'technique' as FilterDimension,
 			slug: tech,
@@ -146,10 +146,10 @@ export function getSidebarSections(): FilterSection[] {
 		}))
 	});
 
-	// Inspiration
+	// インスピレーション
 	const inspirations = getInspirations();
 	sections.push({
-		title: 'Inspiration',
+		title: 'インスピレーション',
 		categories: inspirations.map((i) => ({
 			dimension: 'inspiration' as FilterDimension,
 			slug: i.slug,

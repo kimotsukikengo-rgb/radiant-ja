@@ -8,8 +8,8 @@
 </script>
 
 <svelte:head>
-	<title>All Shaders — Radiant</title>
+	<title>全シェーダー — Radiant</title>
 </svelte:head>
 
-<GalleryHeader title="All Shaders" description="{shaders.length} production-ready shaders & effects. Click to explore, configure, and download." count={shaders.length} />
+<GalleryHeader title="全シェーダー" description="{shaders.length}個の本格シェーダー＆エフェクト。クリックして探索、設定、ダウンロード。" count={shaders.length} />
 <GalleryGrid shaders={shaders} scheme={getScheme()} />

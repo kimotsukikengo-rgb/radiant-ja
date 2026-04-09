@@ -20,17 +20,17 @@
 
 <aside class="panel">
 	<div class="panel-header">
-		<span class="panel-title">Source</span>
+		<span class="panel-title">ソース</span>
 		<div class="panel-actions">
 			<button class="panel-btn" onclick={copySource}>
-				{copied ? 'Copied!' : 'Copy'}
+				{copied ? 'コピー完了！' : 'コピー'}
 			</button>
 			<button class="panel-btn close-btn" onclick={onclose}>&times;</button>
 		</div>
 	</div>
 	<div class="panel-body">
 		{#if loading}
-			<div class="loading">Loading source...</div>
+			<div class="loading">ソースを読み込み中...</div>
 		{:else}
 			<pre><code>{source}</code></pre>
 		{/if}

@@ -26,7 +26,7 @@
 
 <div class="gallery-layout">
 	<!-- Mobile sidebar toggle -->
-	<button class="sidebar-toggle" class:open={sidebarOpen} onclick={() => sidebarOpen = !sidebarOpen} aria-label="Toggle sidebar">
+	<button class="sidebar-toggle" class:open={sidebarOpen} onclick={() => sidebarOpen = !sidebarOpen} aria-label="サイドバー切替">
 		<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
 			{#if sidebarOpen}
 				<line x1="18" y1="6" x2="6" y2="18" />

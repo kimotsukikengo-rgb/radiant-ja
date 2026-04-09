@@ -31,15 +31,15 @@
 </script>
 
 <svelte:head>
-	<title>Radiant — Open Source Shaders & Effects</title>
-	<meta name="description" content="130+ production-ready shaders and visual effects for the web. No dependencies. Just drop in." />
-	<meta property="og:title" content="Radiant — Open Source Shaders & Effects" />
-	<meta property="og:description" content="130+ production-ready shaders and visual effects for the web. No dependencies. Just drop in." />
+	<title>Radiant — オープンソース シェーダー＆エフェクト</title>
+	<meta name="description" content="130以上の本格シェーダーとビジュアルエフェクト。依存関係ゼロ、そのまま使える。" />
+	<meta property="og:title" content="Radiant — オープンソース シェーダー＆エフェクト" />
+	<meta property="og:description" content="130以上の本格シェーダーとビジュアルエフェクト。依存関係ゼロ、そのまま使える。" />
 	<meta property="og:image" content="https://radiant.website/og-image.png" />
 	<meta property="og:type" content="website" />
 	<meta name="twitter:card" content="summary_large_image" />
-	<meta name="twitter:title" content="Radiant — Open Source Shaders & Effects" />
-	<meta name="twitter:description" content="130+ production-ready shaders and visual effects for the web. No dependencies. Just drop in." />
+	<meta name="twitter:title" content="Radiant — オープンソース シェーダー＆エフェクト" />
+	<meta name="twitter:description" content="130以上の本格シェーダーとビジュアルエフェクト。依存関係ゼロ、そのまま使える。" />
 	<meta name="twitter:image" content="https://radiant.website/og-image.png" />
 </svelte:head>
 
@@ -49,8 +49,8 @@
 
 <section class="featured" id="gallery">
 	<header>
-		<h2>Featured</h2>
-		<p>A curated selection from the collection.</p>
+		<h2>注目作品</h2>
+		<p>コレクションから厳選した作品集。</p>
 	</header>
 	<div class="featured-grid">
 		{#each featuredShaders as shader (shader.id)}
@@ -58,7 +58,7 @@
 		{/each}
 	</div>
 	<div class="browse-cta">
-		<a href="/gallery" class="btn btn-solid">Browse Full Collection &rarr;</a>
+		<a href="/gallery" class="btn btn-solid">全コレクションを見る &rarr;</a>
 	</div>
 </section>
 

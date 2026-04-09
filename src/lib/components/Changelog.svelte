@@ -1,33 +1,33 @@
 <section class="changelog" id="changelog">
 	<header>
-		<h2>What's New</h2>
+		<h2>更新履歴</h2>
 	</header>
 	<div class="entries">
 		<div class="entry">
 			<div class="entry-header">
 				<span class="version">v1.1</span>
-				<span class="date">March 19, 2026</span>
+				<span class="date">2026年3月19日</span>
 			</div>
 			<ul>
-				<li>Mouse & touch interactivity for all shaders — move, click, or drag to interact</li>
-				<li>New shaders: Feedback Loop, Dither Gradient, Analog Drift, Shattered Plains, Painted Strata, Synth Ribbon, Hologram Glitch</li>
-				<li>Moonlit Ripple rewritten with 3D perspective, Fresnel water, and adjustable wave intensity</li>
-				<li>Eclipse Glow polished — asymmetric corona, softer diamond ring, cleaner particles</li>
-				<li>Gallery live mode toggle — opt-in to preview all visible shaders at once</li>
-				<li>Per-shader default color schemes</li>
-				<li>Performance improvements across many shaders</li>
+				<li>全シェーダーにマウス＆タッチ操作を追加 — 移動、クリック、ドラッグで操作可能</li>
+				<li>新シェーダー追加：Feedback Loop、Dither Gradient、Analog Drift、Shattered Plains、Painted Strata、Synth Ribbon、Hologram Glitch</li>
+				<li>Moonlit Rippleを3Dパース、フレネル水面、波の強度調整で刷新</li>
+				<li>Eclipse Glowを改善 — 非対称コロナ、柔らかいダイヤモンドリング、より綺麗なパーティクル</li>
+				<li>ギャラリーにライブモード切替を追加 — 表示中の全シェーダーをプレビュー可能</li>
+				<li>シェーダーごとのデフォルトカラースキーム対応</li>
+				<li>多数のシェーダーでパフォーマンス改善</li>
 			</ul>
 		</div>
 		<div class="entry">
 			<div class="entry-header">
 				<span class="version">v1.0</span>
-				<span class="date">March 18, 2026</span>
+				<span class="date">2026年3月18日</span>
 			</div>
 			<ul>
-				<li>Initial release with 50+ production-ready shaders and effects</li>
-				<li>Gallery with filtering by tag, technique, and inspiration</li>
-				<li>Interactive homepage with color scheme selector</li>
-				<li>MIT licensed, zero dependencies</li>
+				<li>50以上の本格シェーダー＆エフェクトを含む初回リリース</li>
+				<li>タグ、テクニック、インスピレーション別フィルタリング付きギャラリー</li>
+				<li>カラースキーム選択機能付きインタラクティブホームページ</li>
+				<li>MITライセンス、依存関係ゼロ</li>
 			</ul>
 		</div>
 	</div>

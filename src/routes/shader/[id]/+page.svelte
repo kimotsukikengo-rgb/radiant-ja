@@ -56,10 +56,10 @@
 	);
 
 	const layouts: { id: Layout; label: string; icon: string }[] = [
-		{ id: 'full', label: 'Full screen', icon: '⬜' },
-		{ id: 'background', label: 'Background', icon: '▣' },
-		{ id: 'hero', label: 'Hero section', icon: '◧' },
-		{ id: 'accent', label: 'Accent', icon: '◨' }
+		{ id: 'full', label: 'フルスクリーン', icon: '⬜' },
+		{ id: 'background', label: '背景', icon: '▣' },
+		{ id: 'hero', label: 'ヒーローセクション', icon: '◧' },
+		{ id: 'accent', label: 'アクセント', icon: '◨' }
 	];
 
 	function sendParam(name: string, value: number) {
@@ -96,7 +96,7 @@
 
 	<div class="main">
 		<header>
-			<a href="/gallery" class="back">&larr; Gallery</a>
+			<a href="/gallery" class="back">&larr; ギャラリー</a>
 			<div class="shader-id">{number} — {shader.title}</div>
 		</header>
 		<div class="preview-area">
@@ -108,7 +108,7 @@
 		<div class="sidebar-inner">
 			{#if shader.inspiration}
 			<div class="sidebar-section inspiration-section">
-				<span class="sidebar-label">Inspired by</span>
+				<span class="sidebar-label">インスピレーション</span>
 				<div class="inspiration-name">{shader.inspiration}</div>
 			</div>
 			{/if}
@@ -124,7 +124,7 @@
 			{/if}
 
 			<div class="sidebar-section">
-				<span class="sidebar-label">Layout</span>
+				<span class="sidebar-label">レイアウト</span>
 				<div class="sidebar-buttons">
 					{#each layouts as layout}
 						{@const desktopOnly = layout.id === 'hero' || layout.id === 'accent'}
@@ -133,7 +133,7 @@
 							class:active={activeLayout === layout.id}
 							class:disabled={isMobile && desktopOnly}
 							onclick={() => { if (!(isMobile && desktopOnly)) activeLayout = layout.id; }}
-							title={isMobile && desktopOnly ? 'Desktop only' : layout.label}
+							title={isMobile && desktopOnly ? 'デスクトップ専用' : layout.label}
 						>
 							<span class="ctrl-icon">{layout.icon}</span>
 							<span class="ctrl-text">{layout.label}</span>
@@ -143,7 +143,7 @@
 			</div>
 
 			<div class="sidebar-section">
-				<span class="sidebar-label">Color scheme</span>
+				<span class="sidebar-label">カラースキーム</span>
 				<div class="sidebar-buttons">
 					{#each colorSchemes as scheme}
 						<button
@@ -161,7 +161,7 @@
 
 			{#if shader.params?.length}
 			<div class="sidebar-section">
-				<span class="sidebar-label">Parameters</span>
+				<span class="sidebar-label">パラメーター</span>
 				<div class="param-controls">
 					{#each shader.params as param}
 						<label class="param-row">
@@ -184,13 +184,13 @@
 
 			<div class="sidebar-section actions-section">
 				<button class="action-btn" class:active={showSource} onclick={toggleSource}>
-					{showSource ? 'Hide' : 'View'} Source
+					{showSource ? '非表示' : '表示'} ソース
 				</button>
 				<a class="action-btn" href="/{shader.file}" download={shader.file}>
-					Download
+					ダウンロード
 				</a>
 				<a class="action-btn" href="/{shader.file}" target="_blank">
-					Fullscreen &rarr;
+					フルスクリーン &rarr;
 				</a>
 			</div>
 		</div>

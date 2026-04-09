@@ -1,23 +1,23 @@
 <section class="how-to-use" id="how-to-use">
 	<header>
-		<h2>How to Use</h2>
-		<p>No npm. No build step. No dependencies.</p>
+		<h2>使い方</h2>
+		<p>npmなし。ビルド不要。依存関係ゼロ。</p>
 	</header>
 	<div class="steps">
 		<div class="step">
 			<span class="step-number">1</span>
-			<h3>Pick</h3>
-			<p>Browse the collection and find a shader you love. Each one is a single, self-contained HTML file.</p>
+			<h3>選ぶ</h3>
+			<p>コレクションを閲覧して、お気に入りのシェーダーを見つけましょう。各シェーダーは単一の自己完結型HTMLファイルです。</p>
 		</div>
 		<div class="step">
 			<span class="step-number">2</span>
-			<h3>Copy</h3>
-			<p>View the source and copy it. That's the whole thing. No packages, no imports, no bundler config.</p>
+			<h3>コピー</h3>
+			<p>ソースを表示してコピーするだけ。パッケージもインポートもバンドラー設定も不要です。</p>
 		</div>
 		<div class="step">
 			<span class="step-number">3</span>
-			<h3>Remix with AI</h3>
-			<p>Paste the source into Claude Code, Cursor, Codex, or any AI coding tool. Ask it to change colors, adjust timing, or adapt the effect for your project.</p>
+			<h3>AIでリミックス</h3>
+			<p>ソースをClaude Code、Cursor、Codexなどの AIコーディングツールに貼り付けて、色の変更やタイミング調整、プロジェクトへの適用を依頼しましょう。</p>
 		</div>
 	</div>
 </section>

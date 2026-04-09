@@ -22,9 +22,9 @@
 				<h1>{title}</h1>
 				<p>{description}</p>
 			</div>
-			<button class="live-toggle" class:active={live} onclick={toggleLive} title={live ? 'Disable live previews' : 'Enable live previews for all visible shaders'}>
+			<button class="live-toggle" class:active={live} onclick={toggleLive} title={live ? 'ライブプレビューを無効にする' : '表示中の全シェーダーのライブプレビューを有効にする'}>
 				<span class="live-dot"></span>
-				<span class="live-label">Live</span>
+				<span class="live-label">ライブ</span>
 			</button>
 		</div>
 		{#if intro}

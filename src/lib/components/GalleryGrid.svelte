@@ -13,7 +13,7 @@
 </div>
 
 {#if shaders.length === 0}
-	<div class="empty">No shaders match the selected filters.</div>
+	<div class="empty">選択したフィルターに一致するシェーダーがありません。</div>
 {/if}
 
 <style>

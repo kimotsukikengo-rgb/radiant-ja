@@ -57,8 +57,8 @@ function prepareShaderForEmbed(rawSource: string): string {
 
 function shaderScript(shaderEmbed: string, filterStyle: string): string {
 	return `  <script>
-    // Shader source is embedded below — edit colors and parameters directly.
-    // The shader runs in an iframe so it gets its own viewport context.
+    // シェーダーソースは以下に埋め込まれています — 色やパラメーターを直接編集できます。
+    // シェーダーはiframe内で実行されるため、独自のビューポートコンテキストを持ちます。
     document.getElementById('shader').srcdoc = \`${shaderEmbed}\`;
   <\/script>`;
 	// Note: the <\/script> above is intentional — it prevents the browser
@@ -74,7 +74,7 @@ function heroTemplate(shader: Shader, shaderEmbed: string, filterStyle: string):
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hero — ${shader.title}</title>
+<title>ヒーロー — ${shader.title}</title>
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
@@ -149,16 +149,16 @@ function heroTemplate(shader: Shader, shaderEmbed: string, filterStyle: string):
   <nav>
     <div class="logo">acme</div>
     <div class="links">
-      <a href="#">Features</a>
-      <a href="#">Pricing</a>
-      <a href="#">About</a>
+      <a href="#">機能</a>
+      <a href="#">料金</a>
+      <a href="#">概要</a>
     </div>
   </nav>
   <section class="hero">
     <div class="hero-content">
-      <h1>Your next big idea starts here</h1>
-      <p>A beautiful landing page with a generative shader that makes your product stand out.</p>
-      <a href="#" class="btn">Get Started</a>
+      <h1>あなたの次の大きなアイデアはここから</h1>
+      <p>ジェネラティブシェーダーで製品を際立たせる美しいランディングページ。</p>
+      <a href="#" class="btn">始める</a>
     </div>
     <div class="hero-shader">
       <iframe id="shader"${filterStyle}></iframe>
@@ -182,7 +182,7 @@ function heroCustomTemplate(shader: Shader, shaderEmbed: string, filterStyle: st
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hero — ${shader.title}</title>
+<title>ヒーロー — ${shader.title}</title>
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
@@ -265,16 +265,16 @@ function heroCustomTemplate(shader: Shader, shaderEmbed: string, filterStyle: st
     <nav>
       <div class="logo">acme</div>
       <div class="links">
-        <a href="#">Features</a>
-        <a href="#">Pricing</a>
-        <a href="#">About</a>
+        <a href="#">機能</a>
+        <a href="#">料金</a>
+        <a href="#">概要</a>
       </div>
     </nav>
     <section class="hero">
       <div class="hero-content">
-        <h1>Your next big idea starts here</h1>
-        <p>A beautiful landing page with a generative shader that makes your product stand out.</p>
-        <a href="#" class="btn">Get Started</a>
+        <h1>あなたの次の大きなアイデアはここから</h1>
+        <p>ジェネラティブシェーダーで製品を際立たせる美しいランディングページ。</p>
+        <a href="#" class="btn">始める</a>
       </div>
     </section>
   </div>
@@ -296,7 +296,7 @@ function backgroundTemplate(shader: Shader, shaderEmbed: string, filterStyle: st
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Background — ${shader.title}</title>
+<title>背景 — ${shader.title}</title>
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
@@ -356,9 +356,9 @@ function backgroundTemplate(shader: Shader, shaderEmbed: string, filterStyle: st
   <section class="viewport">
     <iframe id="shader"${filterStyle}></iframe>
     <div class="overlay">
-      <h1>Welcome</h1>
-      <p>Content overlaid on a full-viewport shader background with a darkening layer.</p>
-      <a href="#" class="btn">Call to Action</a>
+      <h1>ようこそ</h1>
+      <p>全画面シェーダー背景にダークレイヤーを重ねたコンテンツ。</p>
+      <a href="#" class="btn">アクションボタン</a>
     </div>
   </section>
 
@@ -375,7 +375,7 @@ function accentTemplate(shader: Shader, shaderEmbed: string, filterStyle: string
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Accent — ${shader.title}</title>
+<title>アクセント — ${shader.title}</title>
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
@@ -435,9 +435,9 @@ function accentTemplate(shader: Shader, shaderEmbed: string, filterStyle: string
   <section class="viewport">
     <iframe id="shader"${filterStyle}></iframe>
     <div class="content">
-      <h1>Creative Studio</h1>
-      <p>The shader fades in from the right as a dramatic accent, creating depth alongside your content.</p>
-      <a href="#" class="btn">Learn More</a>
+      <h1>クリエイティブスタジオ</h1>
+      <p>シェーダーが右側からフェードインし、ドラマチックなアクセントとしてコンテンツに奥行きを与えます。</p>
+      <a href="#" class="btn">詳しく見る</a>
     </div>
   </section>
 

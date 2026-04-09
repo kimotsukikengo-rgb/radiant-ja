@@ -45,13 +45,13 @@
 
 				let hint = '';
 				if (hasClick && hasMouseMove) {
-					hint = 'Move & click to interact';
+					hint = 'マウス移動＆クリックで操作';
 				} else if (hasMouseDown && hasMouseMove) {
-					hint = 'Drag to interact';
+					hint = 'ドラッグで操作';
 				} else if (hasClick) {
-					hint = 'Click to interact';
+					hint = 'クリックで操作';
 				} else if (hasMouseMove) {
-					hint = 'Move cursor to interact';
+					hint = 'カーソル移動で操作';
 				}
 
 				// Remove any previous hint
@@ -107,16 +107,16 @@
 				<div class="mock-nav">
 					<span class="mock-logo">acme</span>
 					<span class="mock-links">
-						<span>Features</span>
-						<span>Pricing</span>
-						<span>About</span>
+						<span>機能</span>
+						<span>料金</span>
+						<span>概要</span>
 					</span>
 				</div>
 				<div class="hero-body">
 					<div class="mock-content">
-						<h2>Your next big idea starts here</h2>
-						<p>A beautiful landing page with a generative shader that makes your product stand out.</p>
-						<div class="mock-btn">Get Started</div>
+						<h2>あなたの次の大きなアイデアはここから</h2>
+						<p>ジェネラティブシェーダーで製品を際立たせる美しいランディングページ。</p>
+						<div class="mock-btn">始める</div>
 					</div>
 				</div>
 			</div>
@@ -126,16 +126,16 @@
 			<div class="mock-nav">
 				<span class="mock-logo">acme</span>
 				<span class="mock-links">
-					<span>Features</span>
-					<span>Pricing</span>
-					<span>About</span>
+					<span>機能</span>
+					<span>料金</span>
+					<span>概要</span>
 				</span>
 			</div>
 			<div class="hero-body">
 				<div class="mock-content">
-					<h2>Your next big idea starts here</h2>
-					<p>A beautiful landing page with a generative shader that makes your product stand out.</p>
-					<div class="mock-btn">Get Started</div>
+					<h2>あなたの次の大きなアイデアはここから</h2>
+					<p>ジェネラティブシェーダーで製品を際立たせる美しいランディングページ。</p>
+					<div class="mock-btn">始める</div>
 				</div>
 				<div class="hero-shader">
 					<iframe use:hideLabel src="/{shader.file}?p=1.8" title={shader.title} style:filter></iframe>
@@ -146,18 +146,18 @@
 		<div class="mock-layout bg-layout">
 			<iframe use:hideLabel src="/{shader.file}" title={shader.title} style:filter></iframe>
 			<div class="mock-overlay">
-				<h2>Welcome</h2>
-				<p>Content overlaid on a full-viewport shader background with a darkening layer.</p>
-				<div class="mock-btn">Call to Action</div>
+				<h2>ようこそ</h2>
+				<p>全画面シェーダー背景にダークレイヤーを重ねたコンテンツ。</p>
+				<div class="mock-btn">アクションボタン</div>
 			</div>
 		</div>
 	{:else if layout === 'accent'}
 		<div class="mock-layout accent-layout">
 			<iframe use:hideLabel src="/{shader.file}" title={shader.title} style:filter></iframe>
 			<div class="mock-content">
-				<h2>Creative Studio</h2>
-				<p>The shader fades in from the right as a dramatic accent, creating depth alongside your content.</p>
-				<div class="mock-btn">Learn More</div>
+				<h2>クリエイティブスタジオ</h2>
+				<p>シェーダーが右側からフェードインし、ドラマチックなアクセントとしてコンテンツに奥行きを与えます。</p>
+				<div class="mock-btn">詳しく見る</div>
 			</div>
 		</div>
 	{:else}

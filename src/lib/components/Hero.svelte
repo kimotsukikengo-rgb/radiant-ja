@@ -134,10 +134,10 @@
 	<div class="overlay"></div>
 	<div class="content">
 		<h1>Radiant</h1>
-		<p class="tagline">Production-ready shaders & effects for the web. No dependencies. Just drop in.</p>
-		<p class="changelog-link"><a href="/#changelog">v1.1 — Mouse & touch interactivity, 7 new shaders</a></p>
+		<p class="tagline">Web向けの本格シェーダー＆エフェクト集。依存関係ゼロ、そのまま使える。</p>
+		<p class="changelog-link"><a href="/#changelog">v1.1 — マウス＆タッチ操作対応、新シェーダー7種追加</a></p>
 		<div class="ctas">
-			<a href="/gallery" class="btn btn-solid">Browse Collection</a>
+			<a href="/gallery" class="btn btn-solid">コレクションを見る</a>
 			<a href="https://github.com/pbakaus/radiant" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">GitHub</a>
 		</div>
 	</div>
@@ -155,18 +155,18 @@
 		</div>
 		<div class="divider"></div>
 		<label class="control">
-			<span>Chromatic</span>
+			<span>色収差</span>
 			<input type="range" min="0" max="1" step="0.02" value={chromatic} oninput={onChromatic} />
 		</label>
 		<label class="control">
-			<span>Intensity</span>
+			<span>強度</span>
 			<input type="range" min="0.3" max="2" step="0.05" value={intensity} oninput={onIntensity} />
 		</label>
 		<label class="control">
-			<span>Speed</span>
+			<span>速度</span>
 			<input type="range" min="0.05" max="1" step="0.05" value={speed} oninput={onSpeed} />
 		</label>
-		<span class="hint">Drag to rotate</span>
+		<span class="hint">ドラッグで回転</span>
 	</div>
 </section>
 

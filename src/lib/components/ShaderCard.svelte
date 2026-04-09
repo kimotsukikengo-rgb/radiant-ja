@@ -122,7 +122,7 @@
 		<!-- Hover hint: fades when active -->
 		{#if !getLiveMode()}
 			<div class="hover-hint" class:hide={hovered}>
-				<span>Hover to preview</span>
+				<span>ホバーでプレビュー</span>
 			</div>
 		{/if}
 
@@ -138,10 +138,10 @@
 		{/if}
 	</div>
 	<div class="card-info">
-		<div class="card-number">{number}{#if shader.inspiration} <span class="card-muse">— inspired by {shader.inspiration}</span>{/if}</div>
+		<div class="card-number">{number}{#if shader.inspiration} <span class="card-muse">— {shader.inspiration}にインスパイア</span>{/if}</div>
 		<div class="card-title">{shader.title}</div>
 		<div class="card-desc">{shader.desc}</div>
-		<span class="card-action">Explore &rarr;</span>
+		<span class="card-action">詳しく見る &rarr;</span>
 	</div>
 </a>
 
